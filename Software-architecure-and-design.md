@@ -4,6 +4,8 @@ Here is where we see all the modules and how they interact with each other. Thes
 
 ![WitsFreelancing (2)](https://user-images.githubusercontent.com/47746167/63251608-5765ef00-c26e-11e9-8498-d6fd12c9345e.png)
 
+
+https://user-images.githubusercontent.com/47746167/57970866-069cdc80-7987-11e9-828b-90da5002e739.png
 **Component view**
 
 We use a component diagram to illustrate our component view:
