@@ -1,3 +1,9 @@
+**Logical view**
+
+Here is where we see all the modules and how they interact with each other. These are subsystems that work with each other to form the entire system. This view shows us the functionality that the system provides to end users. We used a class diagram to show this view.
+
+![WitsFreelancing (2)](https://user-images.githubusercontent.com/47746167/63251608-5765ef00-c26e-11e9-8498-d6fd12c9345e.png)
+
 **Component view**
 
 We use a component diagram to illustrate our component view:
