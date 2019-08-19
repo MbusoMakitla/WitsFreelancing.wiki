@@ -7,5 +7,5 @@ We use a component diagram to illustrate our component view:
 **Allocation/Deployment View**
 
 This is the view used as the view for deployment. It will be the view that the product owner will be interested in seeing, so they know how the system will be deployed. This will roughly translate to our physical system since it will be exactly how it is going to be implemented. It will also be used to assign work and roles to various stakeholders. We used a deployment diagram to illustrate this view. Our system runs on a two tier layer: Persistence layer and UI layer 
-![Deployment](https://user-images.githubusercontent.com/47746167/57970728-30550400-7985-11e9-8c7b-65b637e76a7f.png)
+
 ![Deployment](https://user-images.githubusercontent.com/47746167/63250871-e96cf800-c26c-11e9-8c9b-0bad75219cbf.png)
