@@ -1,3 +1,10 @@
+**Overview**
+Our architectural design for the app is based on a two tier layered architectural style where tier 0 is the persistence layer and tier 1 is the UI layer In the persistence layer, we have the lamp server which contains MySQL, Apache server and PHP. This layer also provides interface to the UI layer In the UI layer we only have an Android app is our user interface
+
+We choose this design because we only have two layers which means that it will be easy to implement(easy development), also scalability influenced our decision as the app wont scale (we know an average number of students that will use this app). For agility, there won't be any new features that we will need to implement regularly. Performance in our system is not critical and test-ability is crucial our software. The above mentioned reasons lead to use the layered architecture out of all the other architectures.
+
+We didnt include a persistence layer as we realized that there wont be a lot of connections occurring at the same time.
+
 **Logical view**
 
 Here is where we see all the modules and how they interact with each other. These are subsystems that work with each other to form the entire system. This view shows us the functionality that the system provides to end users. We used a class diagram to show this view.
