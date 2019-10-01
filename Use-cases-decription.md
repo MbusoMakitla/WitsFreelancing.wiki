@@ -30,3 +30,6 @@ Show the users balance.
 
 **Create notification:**
 This is invoked when a user is assigned a job.
+
+**Update bid:**
+Allows users to update their bids in case they want to make changes
