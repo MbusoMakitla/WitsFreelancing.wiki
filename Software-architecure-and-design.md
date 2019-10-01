@@ -12,6 +12,8 @@ Here is where we see all the modules and how they interact with each other. Thes
 
 ![WitsFreelancing (2)](https://user-images.githubusercontent.com/47746167/63251608-5765ef00-c26e-11e9-8498-d6fd12c9345e.png)
 
+Link to full UML diagram: https://drive.google.com/open?id=1UaBl7J4VLAevBbzQ277vRpVD2BTbx1Jq
+
 **Process view**
 
 This depicts how the process happens, it is the flow of logic within our software. The system will be represented as a series of communicating processing that will realise the entire system. This view also deals with the dynamic aspect of the system, explains the system processes and how they communicate. To illustrate this view, we used a UML process view diagram. In our process view, we see that our processes runs through 4 layers which are presentation layer, business layer, persistence layer and the database layer.
