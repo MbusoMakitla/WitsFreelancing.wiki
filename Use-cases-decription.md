@@ -16,7 +16,7 @@ Allows users to rate each other after a specefic job is completed
 **Read project:**
 Allows users to view all projects that have been posted.
 
-***Read bid:*
+***Read bid:**
 Shows all the bids for a specific job.
 
 **Create complaint:**
