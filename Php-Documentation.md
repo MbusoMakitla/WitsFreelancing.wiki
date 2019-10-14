@@ -1,22 +1,5 @@
-Script name: Rate.php
-Inputs:
-➢ Name: ACTION
-➢ Priority: 1st
-Types OF ACTION inputs
-Input:
-➢ 0 (rate)
-➢ 8 (view rate)
-Description Action Input
-a) 0 (rate)
-➢ Inputs
-• JOB_ID (INT)
-• RATER (INT, 0 FOR EMPLOYER MAKING THE RATING, 1 FOR EMPLOYEE
-MAKING RATING)
-• RATING(INT)
-➢ Constraints
-• All inputs required and cannot be null
-➢ Output
-• Return Codes
-Return Codes
-➢ 0 – ACTION FAILED
-➢ 1 – ACTION SUCCESS
+[RATE_PHP.pdf](https://github.com/WITS-COMS3010/1608194/files/3726170/RATE_PHP.pdf)
+[JOB_PHP.pdf](https://github.com/WITS-COMS3010/1608194/files/3726175/JOB_PHP.pdf)
+[FUND_PHP.pdf](https://github.com/WITS-COMS3010/1608194/files/3726176/FUND_PHP.pdf)
+[COMPLAINT_PHP.pdf](https://github.com/WITS-COMS3010/1608194/files/3726177/COMPLAINT_PHP.pdf)
+[BID_PHP.pdf](https://github.com/WITS-COMS3010/1608194/files/3726179/BID_PHP.pdf)
