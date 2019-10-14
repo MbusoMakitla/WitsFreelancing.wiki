@@ -16,6 +16,9 @@ Allows users to rate each other after a specefic job is completed
 **Read project:**
 Allows users to view all projects that have been posted.
 
+**Create notification:**
+Sends a notification to the admin if its a complaint or sens a notification to the person who bid for a job
+
 ***Read bid:**
 Shows all the bids for a specific job.
 
@@ -33,3 +36,12 @@ This is invoked when a user is assigned a job.
 
 **Update bid:**
 Allows users to update their bids in case they want to make changes
+
+**Create complaint:**
+Allows users to send a complaint to the admins for a case to be resolved.
+
+**Creating rating:**
+Allows users to rate each other.
+
+** Create transaction:**
+Allows users to create transactions by posting or bidding for jobs.
