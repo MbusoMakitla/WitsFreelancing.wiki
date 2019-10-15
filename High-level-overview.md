@@ -1,4 +1,4 @@
-# Type of users:
+### Type of users:
 **The freelancer:**
 This user is the person who will be searching for jobs and bidding for certain jobs.
 
