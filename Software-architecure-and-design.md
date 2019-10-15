@@ -34,4 +34,5 @@ This is the view used as the view for deployment. It will be the view that the p
 
 **Use case:**
 
-![updated UC](https://user-images.githubusercontent.com/47746167/65989671-686b6800-e48a-11e9-9427-9b261b4aa6ed.png)
+![65989671-686b6800-e48a-11e9-9427-9b261b4aa6ed (1)](https://user-images.githubusercontent.com/47746167/66817008-4fa78b80-ef3b-11e9-805b-588db7a7a11b.png)
+
