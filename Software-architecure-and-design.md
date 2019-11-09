@@ -12,7 +12,7 @@ Here is where we see all the modules and how they interact with each other. Thes
 
 ![WitsFreelancing (2)](https://user-images.githubusercontent.com/47746167/63251608-5765ef00-c26e-11e9-8498-d6fd12c9345e.png)
 
-Link to full UML diagram: https://drive.google.com/open?id=1UaBl7J4VLAevBbzQ277vRpVD2BTbx1Jq
+Link to full UML diagram: https://drive.google.com/open?id=1FlE7q4lmUeWpJOLaORI9LtJrhFMVl0Xg
 
 **Process view**
 
