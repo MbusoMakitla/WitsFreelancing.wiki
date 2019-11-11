@@ -43,5 +43,5 @@ Allows users to send a complaint to the admins for a case to be resolved.
 **Creating rating:**
 Allows users to rate each other.
 
-** Create transaction:**
+**Create transaction:**
 Allows users to create transactions by posting or bidding for jobs.
