@@ -10,14 +10,13 @@ This user will be posting projects/jobs that can be completed by the freelancer.
 Designated person to handle all complaints about the other two users
 
 Note: "The freelancer" and "The service provider" are all on the same platform and both roles can change anytime depending on what functionality of the app the users are currently using.
-**About the system**:
-
 
 **Objective:**
 
 
 Need work done? It's easy. Simply post a job you need completed and receive competitive bids from freelancers. Whatever your needs, there will be a freelancer to get it done.  What's great about it? You only have to pay for work when it has been completed and you're 100% satisfied. You'll receive free bids from our talented freelancers within seconds. We're always here to help. Our support consists of real people who are available 24/7. You can live chat with your freelancers to get constant updates on the progress of your work. Keep up-to-date and on-the-go with our mobile app. Find fellow Wtsies you can trust by browsing their samples of previous work and reading their profile reviews.
 
+**About the system**:
 **Login:**
 For our login system, we used LDPA to simplify logging in for students who will be using the app.
 
