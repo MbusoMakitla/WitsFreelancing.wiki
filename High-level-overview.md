@@ -11,6 +11,8 @@ Designated person to handle all complaints about the other two users
 
 Note: "The freelancer" and "The service provider" are all on the same platform and both roles can change anytime depending on what functionality of the app the users are currently using.
 **About the system**:
+
+
 **Objective:**
 
 
